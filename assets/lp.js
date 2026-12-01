@@ -112,7 +112,7 @@
     jumping = true; window.addEventListener('scroll', jumpEnd, { passive: true }); jumpEnd();
   }, true);
 
-  // Demos: der Titel ist der Knopf, immer nur einer spielt
+  // Demos: Titel und Play/Pause-Zeichen sind Knöpfe, immer nur einer spielt
   var audio = new Audio(), cur = null;
   audio.preload = 'none';
   function fmt(s) { s = Math.max(0, Math.floor(s || 0)); return Math.floor(s / 60) + ':' + ('0' + s % 60).slice(-2); }
@@ -120,11 +120,13 @@
   demos.forEach(function (d) {
     var btn = d.querySelector('.d-t'), bar = d.querySelector('.d-prog');
     d._time = d.querySelector('.d-time'); d._bar = bar.querySelector('span');
-    btn.addEventListener('click', function () {
+    function toggle() {
       if (cur === d) { if (audio.paused) audio.play(); else audio.pause(); return; }
       if (cur) reset(cur);
       cur = d; audio.src = d.getAttribute('data-src'); audio.play();
-    });
+    }
+    btn.addEventListener('click', toggle);
+    d._time.addEventListener('click', toggle);   // Play/Pause-Zeichen vor der Zeit startet und stoppt ebenso
     bar.addEventListener('click', function (e) {
       if (cur !== d || !audio.duration) return;
       var r = bar.getBoundingClientRect();

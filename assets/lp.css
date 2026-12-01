@@ -300,7 +300,7 @@ footer .fcredit a:hover { color: var(--white); }
 .d-t:focus-visible { outline: 2px solid var(--red); outline-offset: 6px; }
 .d-u { display: flex; justify-content: space-between; align-items: baseline; gap: 24px; padding: 14px 0 16px; }
 .d-u q { font-family: "Courier Prime"; font-size: 17px; line-height: 1.4; color: #5d5a54; quotes: "“" "”"; }
-.d-time { font-size: 13px; font-weight: 700; letter-spacing: .14em; font-variant-numeric: tabular-nums; color: #6b6760; white-space: nowrap; display: flex; align-items: center; gap: 10px; }
+.d-time { background: none; border: 0; padding: 0; margin: 0; font-family: inherit; cursor: pointer; font-size: 13px; font-weight: 700; letter-spacing: .14em; font-variant-numeric: tabular-nums; color: #6b6760; white-space: nowrap; display: flex; align-items: center; gap: 10px; }
 .d-time::before { content: ""; width: 0; height: 0; border-left: 10px solid currentColor; border-top: 6px solid transparent; border-bottom: 6px solid transparent; }
 .demo.on .d-time { color: var(--red); }
 .demo.on .d-time::before { width: 9px; height: 11px; border: 0; border-left: 3px solid currentColor; border-right: 3px solid currentColor; box-sizing: border-box; }
