@@ -3,6 +3,7 @@ Take the gloves off! – Pressepaket
 
 Vorschlag für ein Erscheinungsbild des Musiktheaters von Lilith Diringer, Oktober 2026.
 Wie alles zusammenspielt, zeigt der Styleguide (TTGO_Styleguide_2026-10.pdf).
+Der Pressetext zum Stück liegt als TTGO_Pressetext.txt daneben.
 
 01_Logo
   svg/  für Druck und Website
